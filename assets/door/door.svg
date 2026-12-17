@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Psanctuary Church · Reading Room">
+  <title>The door, in Psanctuary Church's colours</title>
+  <rect width="120" height="120" rx="24" fill="#1e3a8a"/>
+  <path d="M34 98V54a26 26 0 0 1 52 0v44" fill="none" stroke="#93c5fd" stroke-width="6" stroke-linecap="round"/>
+  <path d="M60 40v40M40 60h40" stroke="#dbeafe" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="9" fill="#2563eb" stroke="#dbeafe" stroke-width="3"/>
+</svg>
